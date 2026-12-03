@@ -4,9 +4,9 @@
     <strong>SIGGRAPH Asia 2026</strong>
   </p>
   <p align="center">
-<a href="https://dl.acm.org/doi/10.1145/3829340.3842292">
-  <img src="https://shields.io" alt="ACM Digital Library">
-</a>
+    <a href="https://dl.acm.org/doi/10.1145/3829340.3842292">
+      <img src="https://img.shields.io/badge/Paper-ACM-blue" alt="ACM Digital Library">
+    </a>
     <a href="https://huggingface.co/datasets/vLAR/LavalObjaverseDataset"><img src="https://img.shields.io/badge/🤗-Dataset-yellow" alt="Dataset"></a>
     <a href="https://huggingface.co/vLAR/RelightFormer"><img src="https://img.shields.io/badge/🤗-Model-yellow" alt="Model"></a>
     <a href="#license"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg" alt="License"></a>
@@ -16,6 +16,7 @@
 <p align="center">
   <img src="./demo/teaser.jpg" alt="RelightFormer Teaser" width="100%">
 </p>
+
 
 <p align="center">
   <video src="./demo/video.mp4" controls width="80%" style="border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
