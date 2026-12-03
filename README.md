@@ -4,7 +4,9 @@
     <strong>SIGGRAPH Asia 2026</strong>
   </p>
   <p align="center">
-    <a href="https://arxiv.org/abs/2609.07414"><img src="https://img.shields.io/badge/arXiv-2604.07414-b31b1b.svg" alt="arXiv"></a>
+<a href="https://dl.acm.org/doi/10.1145/3829340.3842292">
+  <img src="https://shields.io" alt="ACM Digital Library">
+</a>
     <a href="https://huggingface.co/datasets/vLAR/LavalObjaverseDataset"><img src="https://img.shields.io/badge/🤗-Dataset-yellow" alt="Dataset"></a>
     <a href="https://huggingface.co/vLAR/RelightFormer"><img src="https://img.shields.io/badge/🤗-Model-yellow" alt="Model"></a>
     <a href="#license"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg" alt="License"></a>
