@@ -173,6 +173,29 @@ nohup accelerate launch --main_process_port 25523 \
     > logs/main/post-training.log 2>&1 &
 ```
 
+## 📖 Citation
+
+If you find our method or our dataset helpful in your research, please cite our work along with the prior work we built upon:
+```bibtex
+@inproceedings{10.1145/3829340.3842292,
+  author = {Wang, Hejun and Li, Jinxi and Jiang, Junwei and Mao, Shiwei and Cheng, Hu and Huang, Shouwang and Yang, Bo},
+  title = {RelightFormer: Feed-forward Generative Transformer for Multiview Object Relighting},
+  year = {2026},
+  isbn = {9798400728426},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3829340.3842292},
+  doi = {10.1145/3829340.3842292},
+  abstract = {Image relighting is traditionally tackled via complex inverse rendering pipelines, which suffer from ill-posed optimization, or single-image generative models that ignore crucial multi-view cues necessary for understanding 3D geometry and material interactions. To address these limitations, we introduce a feed-forward generative Transformer for direct single- and multi-view image relighting that entirely bypasses explicit intrinsic property estimation. Adapted from a video foundation model, our architecture features a latent illumination module that dynamically injects target environment maps into spatial features via cross-attention. Furthermore, we employ permutation-invariant positional encodings to symmetrically process unordered multi-view inputs without sequential bias. To train this robust data-driven model, we construct the massive Laval Objaverse Dataset (LOD), comprising 90K objects and 39K unique illuminations. Extensive experiments demonstrate state-of-the-art visual quality, photorealistic relighting quality, and strong zero-shot generalization across single-view, multi-view, and novel-view relighting tasks. Code and data for this paper are at: https://github.com/vLAR-group/RelightFormer.},
+  booktitle = {Proceedings of the SIGGRAPH Asia 2026 Conference Papers},
+  articleno = {60},
+  numpages = {12},
+  keywords = {Image Relighting, Generative Model},
+  location = {Kuala Lumpur, Malaysia},
+  series = {SA Conference Papers '26}
+}
+```
+
 ## 📜 License
 
 This work, including the code and dataset, is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0).
